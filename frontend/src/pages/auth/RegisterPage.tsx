@@ -101,7 +101,7 @@ export default function RegisterPage() {
     <div className="register-page">
       <header className="register-header">
         <Link to="/" className="auth-brand">
-          <img src="/commonsense-logo.png" alt="Commonsense" />
+          <img src="/resourcify-logo.svg" alt="Resourcify" />
         </Link>
 
         <p>
