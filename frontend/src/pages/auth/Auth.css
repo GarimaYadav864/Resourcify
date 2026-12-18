@@ -467,3 +467,6 @@
 .auth-form-container .auth-input-wrap + label {
   margin-top: 20px;
 }
+
+.auth-brand img, .auth-mobile-logo img { width: min(100%, 270px); height: auto; object-fit: contain; }
+.auth-brand { display: inline-flex; align-items: center; justify-content: center; }
