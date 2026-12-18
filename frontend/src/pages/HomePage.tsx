@@ -81,7 +81,7 @@ function App() {
       <nav className="navbar">
         <a href="#home" className="brand" onClick={closeMenu}>
           <img
-            src="/resourcify-logo.svg"
+            src="/resourcify-mark.svg"
             alt="Resourcify community logo"
             className="brand-logo"
           />
