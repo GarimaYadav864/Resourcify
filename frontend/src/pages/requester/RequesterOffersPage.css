@@ -391,3 +391,53 @@
 .delivery-quote-preview > button:disabled { opacity: .55; cursor: wait; }
 .delivery-quote-preview > div { display: grid; gap: 5px; padding: 12px; border: 1px solid #dce7dc; border-radius: 8px; background: white; color: var(--forest); }
 .delivery-quote-preview span { color: var(--muted); font-size: 11px; }
+
+
+/* Resourcify offers experience refinement */
+.requester-offers-page { max-width: 1180px; }
+.requester-offers-page .offers-heading { align-items: flex-end; }
+.requester-offers-page .offers-heading h1 { color: var(--forest); letter-spacing: -.7px; }
+.requester-offers-page .offers-refresh { min-height: 42px; transition: border-color .2s, background .2s, transform .2s; }
+.requester-offers-page .offers-refresh:hover { border-color: var(--forest); background: #f7faf5; transform: translateY(-1px); }
+.requester-offers-page .offers-stats > div { position: relative; overflow: hidden; box-shadow: 0 5px 18px rgba(24, 54, 42, .035); }
+.requester-offers-page .offers-stats > div::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 3px; background: #c8a85b; }
+.requester-offers-page .offers-stats strong { font-family: "Playfair Display", serif; font-size: 29px; }
+.requester-offers-page .offers-filter { padding-bottom: 5px; }
+.requester-offers-page .offers-filter button { transition: all .18s ease; }
+.requester-offers-page .offers-filter button:hover:not(.active) { border-color: #b9c9b7; color: var(--forest); background: #f8faf6; }
+.requester-offers-page .offer-card { position: relative; overflow: hidden; box-shadow: 0 7px 22px rgba(24, 54, 42, .045); transition: border-color .2s, box-shadow .2s, transform .2s; }
+.requester-offers-page .offer-card:hover { border-color: #cbd9c9; box-shadow: 0 12px 28px rgba(24, 54, 42, .075); transform: translateY(-2px); }
+.requester-offers-page .offer-card-heading { align-items: flex-start; }
+.requester-offers-page .offer-card h3 { color: var(--forest); font-size: 20px; letter-spacing: -.25px; }
+.requester-offers-page .offer-status { white-space: nowrap; }
+.requester-offers-page .offer-information { margin-top: 16px; padding: 17px 0; }
+.requester-offers-page .offer-information strong { color: #263b31; }
+.requester-offers-page .offer-location { line-height: 1.5; }
+.requester-offers-page .offer-location svg { flex: 0 0 auto; color: #a88943; }
+.requester-offers-page .offer-footer { padding-top: 3px; }
+.requester-offers-page .confirm-offer-btn,
+.requester-offers-page .cancel-offer-btn { min-height: 38px; transition: background .18s, border-color .18s, transform .18s; }
+.requester-offers-page .confirm-offer-btn:hover:not(:disabled) { background: #244b3c; border-color: #244b3c; transform: translateY(-1px); }
+.requester-offers-page .cancel-offer-btn:hover:not(:disabled) { background: #fff7f6; border-color: #c9857d; }
+.requester-offers-page .delivery-arrangement-panel { border-color: #d6e3d3; background: linear-gradient(135deg, #f7faf5, #fbfcf8); }
+.requester-offers-page .delivery-arrangement-form input:focus,
+.requester-offers-page .delivery-arrangement-form select:focus { outline: 3px solid rgba(49, 91, 68, .12); border-color: var(--forest); }
+.requester-offers-page .delivery-arrangement-form label { gap: 7px; }
+.requester-offers-page .delivery-arrangement-actions button:hover:not(:disabled) { filter: brightness(.96); }
+.requester-offers-page .delivery-arranged-summary { padding: 5px 0; }
+.requester-offers-page .offers-empty,
+.requester-offers-page .offers-loading { box-shadow: 0 7px 22px rgba(24, 54, 42, .035); }
+.requester-offers-page .offers-empty > svg,
+.requester-offers-page .offers-loading > svg { color: #a88943; }
+@media (max-width: 700px) {
+  .requester-offers-page .offers-heading { align-items: stretch; }
+  .requester-offers-page .offers-refresh { align-self: flex-start; }
+  .requester-offers-page .offers-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .requester-offers-page .offers-stats > div { gap: 7px; min-width: 0; padding: 12px 10px; }
+  .requester-offers-page .offers-stats span { font-size: 10px; line-height: 1.35; }
+  .requester-offers-page .offers-stats strong { font-size: 23px; }
+  .requester-offers-page .offer-card { padding: 17px; }
+  .requester-offers-page .offer-card-heading { flex-direction: column; }
+  .requester-offers-page .offer-actions { width: 100%; flex-wrap: wrap; }
+  .requester-offers-page .offer-actions button { flex: 1; }
+}
