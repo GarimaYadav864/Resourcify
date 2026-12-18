@@ -4,18 +4,18 @@
 :root {
   font-family: "DM Sans", sans-serif;
   color: #25332b;
-  background: #f8f6ef;
+  background: #f8f5ec;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 
-  --forest: #031f1b;
-  --forest-light: #286b50;
-  --gold: #d6b15c;
-  --ivory: #f8f6ef;
-  --sage: #e7efe5;
-  --text: #25332b;
-  --muted: #727c73;
+  --forest: #073f2d;
+  --forest-light: #23845c;
+  --gold: #c89d35;
+  --ivory: #f8f5ec;
+  --sage: #e5efe3;
+  --text: #20382d;
+  --muted: #6e7d73;
 }
 
 * {
@@ -54,8 +54,8 @@ img {
 }
 
 ::selection {
-  background: #d6b15c;
-  color: #031f1b;
+  background: #c89d35;
+  color: #073f2d;
 }
 
 
@@ -65,7 +65,7 @@ img {
   align-items: center;
   justify-content: center;
   background: #f8f6ef;
-  color: #031f1b;
+  color: #073f2d;
   font-size: 16px;
   font-weight: 600;
 }

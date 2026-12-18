@@ -43,7 +43,7 @@ export default function ResetPasswordPage() {
     <div className="auth-page">
       <section className="auth-brand-panel">
         <Link to="/" className="auth-brand">
-          <img src="/commonsense-logo.png" alt="Commonsense" />
+          <img src="/resourcify-logo.svg" alt="Resourcify" />
         </Link>
         <div className="auth-brand-content">
           <span className="auth-eyebrow">SECURE YOUR ACCOUNT</span>
@@ -55,7 +55,7 @@ export default function ResetPasswordPage() {
       <section className="auth-form-panel">
         <div className="auth-form-container">
           <Link to="/" className="auth-mobile-logo">
-            <img src="/commonsense-logo.png" alt="Commonsense" />
+            <img src="/resourcify-logo.svg" alt="Resourcify" />
           </Link>
           {success ? (
             <div className="auth-success-state">

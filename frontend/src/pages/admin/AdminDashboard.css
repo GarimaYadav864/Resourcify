@@ -149,3 +149,28 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Resourcify unified workspace refinement */
+.admin-dashboard { gap:25px; }
+.admin-heading {
+ position:relative; overflow:hidden; padding:32px 35px;
+ border:1px solid #e4eade; border-radius:20px;
+ background:radial-gradient(circle at 92% 10%,rgba(200,157,53,.16),transparent 26%),linear-gradient(120deg,#fffefa,#f0f5ed);
+ box-shadow:0 14px 38px rgba(7,63,45,.055);
+}
+.admin-heading h1 { font-size:clamp(31px,3.8vw,42px); letter-spacing:-1.2px; }
+.admin-heading p { line-height:1.7; }
+.admin-refresh { min-height:44px; padding:0 16px; border-radius:10px; }
+.admin-stat-card,.admin-role-section { border-radius:16px; box-shadow:0 8px 24px rgba(7,63,45,.035); transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease; }
+.admin-stat-card:hover,.admin-role-section:hover { transform:translateY(-2px); border-color:#d6e2d2; box-shadow:0 14px 30px rgba(7,63,45,.07); }
+.admin-stat-card { padding:24px; }
+.admin-stat-card h2 { font-size:32px; letter-spacing:-1px; }
+.admin-role-section { padding:27px; }
+.admin-role-grid div { border:1px solid #e8eee4; border-radius:13px; background:linear-gradient(145deg,#f8faf5,#f0f4eb); }
+.admin-role-grid strong { font-size:27px; }
+@media(max-width:550px) {
+ .admin-heading { padding:25px 21px; border-radius:16px; }
+ .admin-heading h1 { font-size:31px; }
+ .admin-refresh { width:100%; justify-content:center; }
+ .admin-stat-card:hover,.admin-role-section:hover { transform:none; }
+}

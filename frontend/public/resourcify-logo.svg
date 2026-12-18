@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650">
+<rect width="1000" height="650" rx="34" fill="#F8F5EC"/>
+<g transform="translate(290 8) scale(1)"><svg x="0" y="0" width="420" height="340" viewBox="0 0 420 340"><g stroke="#164B37" stroke-width="2.5" opacity=".8">
+<path d="M48 110 112 68 177 88 245 44 320 78 374 136M48 110 36 220 105 278 188 248 276 292 374 220 374 136M112 68 105 278M177 88 188 248M245 44 276 292M320 78 374 220M48 110 177 88 320 78M36 220 188 248 374 220"/>
+</g>
+<g fill="#23845C"><circle cx="48" cy="110" r="13"/><circle cx="112" cy="68" r="10"/><circle cx="177" cy="88" r="8"/><circle cx="245" cy="44" r="12"/><circle cx="320" cy="78" r="9"/><circle cx="374" cy="136" r="12"/><circle cx="36" cy="220" r="9"/><circle cx="105" cy="278" r="11"/><circle cx="188" cy="248" r="8"/><circle cx="276" cy="292" r="11"/><circle cx="374" cy="220" r="10"/></g>
+<g fill="#D6AC49"><circle cx="84" cy="172" r="8"/><circle cx="212" cy="148" r="9"/><circle cx="300" cy="177" r="8"/></g>
+<g fill="#F1D99A"><path d="M104 192 155 151l50 41v68h-101z"/><path d="M212 176 263 135l51 41v85H212z"/></g>
+<g fill="#176B4B"><path d="m82 194 73-59 73 59h-25v72h-96v-72z"/><path d="m190 178 73-59 73 59h-25v88h-96v-88z"/></g>
+<g fill="#073F2D"><path d="M144 218h23v48h-23zM252 205h24v61h-24z"/></g>
+<g fill="#D6AC49"><circle cx="72" cy="102" r="16"/><path d="M48 151c0-17 11-29 24-29s24 12 24 29v5H48z"/></g>
+<g fill="#23845C"><circle cx="350" cy="115" r="16"/><path d="M326 164c0-17 11-29 24-29s24 12 24 29v5h-48z"/></g>
+<g stroke="#176B4B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M126 280c16-18 32-18 48-8l28 17c10 6 22 4 29-4l15-16c7-8 20-8 28-1l26 24c7 7 7 18 0 25l-14 14c-9 9-23 10-33 3l-54-35"/>
+</g>
+<path d="M198 102c-18-28-45-18-39 7 4 17 25 29 39 40 14-11 35-23 39-40 6-25-21-35-39-7Z" fill="#7EA66A"/>
+<path d="M198 103c-7-17-7-30 0-42 8 12 8 25 0 42Z" fill="#23845C"/>
+</svg></g>
+<text x="500" y="465" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="800" letter-spacing="-6" fill="#073F2D">Resourci<tspan fill="#C89D35">fy</tspan></text>
+<path d="M155 520h105M740 520h105" stroke="#C89D35" stroke-width="5"/>
+<text x="500" y="535" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-style="italic" font-weight="600" fill="#164B37">A Community Needs and Resource Matching Engine</text>
+</svg>

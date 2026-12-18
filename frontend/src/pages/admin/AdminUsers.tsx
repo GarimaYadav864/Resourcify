@@ -120,7 +120,7 @@ export default function AdminUsers() {
           <span className="admin-eyebrow">COMMUNITY MANAGEMENT</span>
           <h1>Community Members</h1>
           <p>
-            View and manage the people making Commonsense possible.
+            View and manage the people making Resourcify possible.
           </p>
         </div>
 

@@ -15,15 +15,15 @@ const sendPasswordResetEmail = async ({ to, resetUrl }) => {
     body: JSON.stringify({
       from,
       to: [to],
-      subject: "Reset your Commonsense password",
+      subject: "Reset your Resourcify password",
       html: `
         <div style="font-family:Arial,sans-serif;max-width:560px;margin:auto;color:#18352b;line-height:1.6">
-          <h2 style="color:#031f1b">Reset your password</h2>
-          <p>We received a request to reset the password for your Commonsense account.</p>
-          <p><a href="${resetUrl}" style="display:inline-block;padding:12px 20px;background:#031f1b;color:#fff;text-decoration:none;border-radius:6px">Reset password</a></p>
+          <h2 style="color:#073f2d">Reset your password</h2>
+          <p>We received a request to reset the password for your Resourcify account.</p>
+          <p><a href="${resetUrl}" style="display:inline-block;padding:12px 20px;background:#073f2d;color:#fff;text-decoration:none;border-radius:6px">Reset password</a></p>
           <p>This link expires in 15 minutes and can only be used once.</p>
           <p>If you didn't request this, you can safely ignore this email.</p>
-          <p style="color:#718078;font-size:12px">Commonsense · A Community Needs and Resource Matching Engine</p>
+          <p style="color:#718078;font-size:12px">Resourcify · A Community Needs and Resource Matching Engine</p>
         </div>
       `,
     }),

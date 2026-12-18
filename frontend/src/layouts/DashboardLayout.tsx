@@ -134,8 +134,8 @@ export default function DashboardLayout() {
         } ${roleKey === "admin" ? "admin-sidebar" : ""}`}
       >
         <div className="sidebar-brand">
-          <img src="/commonsense-logo.png" alt="Commonsense logo" />
-          <span>commonsense</span>
+          <img src="/resourcify-mark.svg" alt="Resourcify logo" />
+          <span>Resourcify</span>
 
           {roleKey === "admin" && (
             <span className="admin-brand-label">ADMIN</span>

@@ -196,3 +196,28 @@
     transform: rotate(360deg);
   }
 }
+
+/* Resourcify unified workspace refinement */
+.volunteer-dashboard { gap:25px; }
+.volunteer-welcome {
+ position:relative; overflow:hidden; padding:38px;
+ border:1px solid rgba(200,157,53,.28); border-radius:20px;
+ background:radial-gradient(circle at 88% 15%,rgba(200,157,53,.2),transparent 25%),linear-gradient(120deg,#073f2d,#0b5139 72%,#174b3b);
+ box-shadow:0 16px 38px rgba(7,63,45,.14);
+}
+.volunteer-welcome h1 { letter-spacing:-1.1px; }
+.volunteer-welcome-icon { background:rgba(255,255,255,.045); box-shadow:inset 0 0 0 7px rgba(255,255,255,.025); }
+.volunteer-stat-card,.volunteer-action-card { border-radius:16px; box-shadow:0 8px 24px rgba(7,63,45,.04); transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease; }
+.volunteer-stat-card:hover,.volunteer-action-card:hover { transform:translateY(-2px); border-color:#d6e2d2; box-shadow:0 14px 30px rgba(7,63,45,.075); }
+.volunteer-stat-card { padding:24px; }
+.volunteer-stat-icon { border-radius:13px; }
+.volunteer-stat-card h2 { font-size:32px; letter-spacing:-1px; }
+.volunteer-action-card { padding:30px; background:linear-gradient(120deg,#fffefa,#f1f5ed); }
+.volunteer-action-link { min-height:44px; padding:0 16px; border-radius:10px; background:#073f2d; color:white; }
+.volunteer-action-link:hover { background:#176b4b; }
+.volunteer-refresh { border-radius:9px; padding:10px 13px; }
+@media(max-width:650px) {
+ .volunteer-welcome { padding:27px 22px; border-radius:16px; }
+ .volunteer-stat-card,.volunteer-action-card { border-radius:14px; }
+ .volunteer-stat-card:hover,.volunteer-action-card:hover { transform:none; }
+}

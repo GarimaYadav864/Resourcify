@@ -14,7 +14,7 @@ export default function ProtectedRoute({
   if (loading) {
     return (
       <div className="route-loading" role="status">
-        Verifying your Commonsense session...
+        Verifying your Resourcify session...
       </div>
     );
   }
