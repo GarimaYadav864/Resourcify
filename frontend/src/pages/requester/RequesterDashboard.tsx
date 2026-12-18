@@ -213,7 +213,7 @@ function RequesterDashboard() {
           <div className="panel-heading">
             <div>
               <h2>Quick actions</h2>
-              <p>Get started with Commonsense.</p>
+              <p>Get started with Resourcify.</p>
             </div>
           </div>
 
@@ -261,7 +261,7 @@ function RequesterDashboard() {
         <div>
           <h2>Stronger communities start with sharing.</h2>
           <p>
-            Commonsense brings people and resources together, one meaningful
+            Resourcify brings people and resources together, one meaningful
             connection at a time.
           </p>
         </div>
