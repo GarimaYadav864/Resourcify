@@ -103,7 +103,7 @@ function AdminDashboard() {
       <div className="admin-heading">
         <div>
           <span className="admin-eyebrow">
-            COMMONSENSE ADMINISTRATION
+            RESOURCIFY ADMINISTRATION
           </span>
           <h1>Platform Overview</h1>
           <p>
