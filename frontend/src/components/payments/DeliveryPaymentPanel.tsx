@@ -134,7 +134,7 @@ export default function DeliveryPaymentPanel({
         key: keyId,
         amount: order.amount,
         currency: order.currency,
-        name: "Commonsense",
+        name: "Resourcify",
         description: isContribution
           ? `Contribution for ${providerName}`
           : "Community delivery transportation",
