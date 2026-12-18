@@ -273,7 +273,7 @@ function App() {
       <footer className="footer" id="contact">
         <div className="footer-main">
           <div className="footer-brand">
-            <img src="/resourcify-logo.svg" alt="" />
+            <img src="/resourcify-mark.svg" alt="" />
             <div>
               <strong>Resourcify</strong>
               <p>A Community Needs and Resource Matching Engine</p>
