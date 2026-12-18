@@ -78,7 +78,7 @@ function ProviderOffersPage() {
     const confirmed = window.confirm(
       response === "accepted"
         ? "Accept this offer? The requested quantity will be reserved from your resource."
-        : "Reject this offer? Commonsense will attempt to contact the next eligible provider."
+        : "Reject this offer? Resourcify will attempt to contact the next eligible provider."
     );
 
     if (!confirmed) return;
@@ -186,7 +186,7 @@ function ProviderOffersPage() {
           <Package size={40} />
           <h3>No pending offers right now</h3>
           <p>
-            When Commonsense matches your available resources with a
+            When Resourcify matches your available resources with a
             community request, the offer will appear here.
           </p>
           <button onClick={fetchOffers}>Check Again</button>
