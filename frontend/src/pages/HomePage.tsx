@@ -81,11 +81,11 @@ function App() {
       <nav className="navbar">
         <a href="#home" className="brand" onClick={closeMenu}>
           <img
-            src="/commonsense-logo.png"
-            alt="Commonsense logo"
+            src="/resourcify-logo.svg"
+            alt="Resourcify community logo"
             className="brand-logo"
           />
-          <span>Commonsense</span>
+          <span>Resourcify</span>
         </a>
 
         <button
@@ -154,8 +154,8 @@ function App() {
         <div className="hero-visual">
           <div className="hero-image-frame">
             <img
-              src="/commonsense-logo.png"
-              alt="Commonsense community network illustration"
+              src="/resourcify-logo.svg"
+              alt="Resourcify community network illustration"
               className="hero-logo"
             />
           </div>
@@ -186,7 +186,7 @@ function App() {
 
       <section className="intro-section" id="about">
         <div className="section-heading">
-          <span className="eyebrow">THE IDEA BEHIND COMMONSENSE</span>
+          <span className="eyebrow">THE IDEA BEHIND RESOURCIFY</span>
           <h2>
             Because having resources
             <br />
@@ -194,7 +194,7 @@ function App() {
           </h2>
           <p>
             Communities often have resources available while people nearby
-            struggle to access them. Commonsense bridges this gap by creating
+            struggle to access them. Resourcify bridges this gap by creating
             a smarter way to discover, match and coordinate resources.
           </p>
         </div>
@@ -218,7 +218,7 @@ function App() {
       <section className="process-section" id="how-it-works">
         <div className="process-heading">
           <span className="eyebrow">SIMPLE. CONNECTED. MEANINGFUL.</span>
-          <h2>How Commonsense works</h2>
+          <h2>How Resourcify works</h2>
           <p>
             From identifying a need to completing a resource handover,
             every step is designed to make community collaboration easier.
@@ -252,7 +252,7 @@ function App() {
           </h2>
           <p>
             Whether you need support or have resources to share,
-            there's a place for you in Commonsense.
+            there's a place for you in Resourcify.
           </p>
 
           <div className="join-actions">
@@ -273,9 +273,9 @@ function App() {
       <footer className="footer" id="contact">
         <div className="footer-main">
           <div className="footer-brand">
-            <img src="/commonsense-logo.png" alt="" />
+            <img src="/resourcify-logo.svg" alt="" />
             <div>
-              <strong>Commonsense</strong>
+              <strong>Resourcify</strong>
               <p>A Community Needs and Resource Matching Engine</p>
             </div>
           </div>
@@ -284,7 +284,7 @@ function App() {
           </p>
         </div>
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Commonsense. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} Resourcify. All rights reserved.</span>
           <span>Made for communities, powered by collaboration.</span>
         </div>
       </footer>
