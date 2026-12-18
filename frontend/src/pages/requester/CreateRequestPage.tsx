@@ -62,7 +62,7 @@ export default function CreateRequestPage() {
     setCoordinates(null);
 
     if (!window.isSecureContext) {
-      setLocationError("Location requires a secure HTTPS connection. Please open the deployed Commonsense website.");
+      setLocationError("Location requires a secure HTTPS connection. Please open the deployed Resourcify website.");
       return;
     }
 
@@ -250,7 +250,7 @@ export default function CreateRequestPage() {
           <span className="request-eyebrow">COMMUNITY SUPPORT</span>
           <h1>Create a request</h1>
           <p>
-            Tell us what you need. Commonsense will help connect you with
+            Tell us what you need. Resourcify will help connect you with
             available resources.
           </p>
         </div>
