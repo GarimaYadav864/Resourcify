@@ -47,7 +47,7 @@ app.use(express.json({ limit: "3mb" }));
 app.get("/", (req, res) => {
   res.status(200).json({
     success: true,
-    message: "Commonsense API is running 🚀",
+    message: "Resourcify API is running 🚀",
   });
 });
 
@@ -105,7 +105,7 @@ const startServer = async () => {
 
     // 3. Start HTTP server
     httpServer.listen(PORT, "0.0.0.0", () => {
-      console.log(`Commonsense API running on port ${PORT}`);
+      console.log(`Resourcify API running on port ${PORT}`);
       console.log("Socket.IO initialized successfully");
     });
 
