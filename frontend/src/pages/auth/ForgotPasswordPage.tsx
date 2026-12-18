@@ -31,12 +31,12 @@ export default function ForgotPasswordPage() {
     <div className="auth-page">
       <section className="auth-brand-panel">
         <Link to="/" className="auth-brand">
-          <img src="/commonsense-logo.png" alt="Commonsense" />
+          <img src="/resourcify-logo.svg" alt="Resourcify" />
         </Link>
         <div className="auth-brand-content">
           <span className="auth-eyebrow">ACCOUNT RECOVERY</span>
           <h1>Every good connection starts with <span>trust.</span></h1>
-          <p>We'll help you securely get back to your Commonsense community.</p>
+          <p>We'll help you securely get back to your Resourcify community.</p>
         </div>
         <span className="auth-brand-footer">A Community Needs and Resource Matching Engine</span>
       </section>
@@ -44,7 +44,7 @@ export default function ForgotPasswordPage() {
       <section className="auth-form-panel">
         <div className="auth-form-container">
           <Link to="/" className="auth-mobile-logo">
-            <img src="/commonsense-logo.png" alt="Commonsense" />
+            <img src="/resourcify-logo.svg" alt="Resourcify" />
           </Link>
           {submitted ? (
             <div className="auth-success-state">
