@@ -82,7 +82,7 @@ export default function AdminReports() {
     if (!data) return;
 
     const rows = [
-      ["Commonsense Operational Report"],
+      ["Resourcify Operational Report"],
       ["Generated At", new Date(data.generatedAt).toLocaleString()],
       [],
       ["Overview Metric", "Value"],
@@ -120,7 +120,7 @@ export default function AdminReports() {
     const link = document.createElement("a");
 
     link.href = url;
-    link.download = `commonsense-report-${new Date()
+    link.download = `resourcify-report-${new Date()
       .toISOString()
       .slice(0, 10)}.csv`;
 
