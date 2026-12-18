@@ -30,7 +30,7 @@ export default function AdminSidebar({
       <div className="admin-brand">
         <Leaf size={25} />
         <div>
-          <h2>Commonsense</h2>
+          <h2>Resourcify</h2>
           <span>ADMIN PANEL</span>
         </div>
       </div>
