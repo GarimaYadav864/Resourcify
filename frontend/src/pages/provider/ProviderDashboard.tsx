@@ -256,7 +256,7 @@ function ProviderDashboard() {
           <span>SMALL ACTS. STRONGER COMMUNITIES.</span>
           <h2>Your resources can make someone's day better.</h2>
           <p>
-            Keep your listings updated so Commonsense can find relevant
+            Keep your listings updated so Resourcify can find relevant
             community matches.
           </p>
         </div>
