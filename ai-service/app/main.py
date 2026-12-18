@@ -4,7 +4,7 @@ from fastapi import FastAPI
 from app.routes.matching import router as matching_router
 
 app = FastAPI(
-    title="Commonsense AI Service",
+    title="Resourcify AI Service",
     description="Intelligent Community Resource Matching Engine",
     version="1.0.0",
 )
@@ -16,7 +16,7 @@ app.include_router(matching_router)
 def home():
     return {
         "success": True,
-        "message": "Commonsense AI Service is running!"
+        "message": "Resourcify AI Service is running!"
     }
 
 
@@ -24,6 +24,6 @@ def home():
 def health_check():
     return {
         "success": True,
-        "service": "Commonsense AI",
+        "service": "Resourcify AI",
         "status": "healthy"
     }
