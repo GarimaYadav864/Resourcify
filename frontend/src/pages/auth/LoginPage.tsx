@@ -56,7 +56,7 @@ export default function LoginPage() {
     <div className="auth-page">
       <section className="auth-brand-panel">
         <Link to="/" className="auth-brand">
-          <img src="/commonsense-logo.png" alt="Commonsense" />
+          <img src="/resourcify-logo.svg" alt="Resourcify" />
         </Link>
 
         <div className="auth-brand-content">
@@ -82,7 +82,7 @@ export default function LoginPage() {
       <section className="auth-form-panel">
         <div className="auth-form-container">
           <Link to="/" className="auth-mobile-logo">
-            <img src="/commonsense-logo.png" alt="Commonsense" />
+            <img src="/resourcify-logo.svg" alt="Resourcify" />
           </Link>
 
           <span className="auth-eyebrow">YOUR COMMUNITY AWAITS</span>
