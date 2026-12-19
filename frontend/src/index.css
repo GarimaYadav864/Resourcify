@@ -69,3 +69,43 @@ img {
   font-size: 16px;
   font-weight: 600;
 }
+
+/* Shared session-loading state */
+.route-loading {
+  position: relative;
+  flex-direction: column;
+  gap: 18px;
+  padding: 32px 20px;
+  color: var(--forest);
+  text-align: center;
+  letter-spacing: 0.1px;
+}
+
+.route-loading::before {
+  content: "";
+  width: 38px;
+  height: 38px;
+  border: 3px solid #dce8dc;
+  border-top-color: var(--gold);
+  border-right-color: var(--forest-light);
+  border-radius: 50%;
+  animation: resourcify-route-spin 0.85s linear infinite;
+}
+
+.route-loading::after {
+  content: "RESOURCIFY";
+  color: #819087;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.4px;
+}
+
+@keyframes resourcify-route-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-loading::before {
+    animation-duration: 2.5s;
+  }
+}
