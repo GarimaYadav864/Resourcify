@@ -78,7 +78,7 @@ function NotificationHistoryPage() {
     } finally {
       setLoading(false);
     }
-  }, []);
+  }, [filter]);
 
   useEffect(() => {
     fetchNotifications(1);
