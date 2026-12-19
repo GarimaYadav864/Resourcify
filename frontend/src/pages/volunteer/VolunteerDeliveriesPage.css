@@ -289,3 +289,35 @@
 .volunteer-location-sharing{margin-top:14px;padding:13px;border-radius:9px;background:#eef4ed}
 .volunteer-location-sharing p{margin-bottom:10px;color:#405b49;font-size:12px;line-height:1.5}
 .volunteer-progress-btn.secondary{background:#68766c}
+
+
+/* Resourcify volunteer delivery refinement */
+.volunteer-deliveries-page { max-width: 1180px; margin: 0 auto; color: var(--text); }
+.volunteer-page-heading { align-items: flex-end; }
+.volunteer-page-heading h1 { color: var(--forest); letter-spacing: -.7px; }
+.volunteer-refresh-btn { min-height: 42px; transition: all .18s ease; }
+.volunteer-refresh-btn:hover:not(:disabled) { border-color: #9caf9b; background: #f7faf5; transform: translateY(-1px); }
+.volunteer-tabs { gap: 5px; }
+.volunteer-tabs button { border-radius: 8px 8px 0 0; transition: color .18s,background .18s; }
+.volunteer-tabs button:hover:not(.active) { color: var(--forest); background: #f7faf5; }
+.volunteer-delivery-card { box-shadow: 0 6px 20px rgba(24,54,42,.04); transition: border-color .2s,box-shadow .2s,transform .2s; }
+.volunteer-delivery-card:hover { border-color: #cbd9c9; box-shadow: 0 12px 26px rgba(24,54,42,.07); transform: translateY(-2px); }
+.volunteer-delivery-card h3 { color: var(--forest); letter-spacing: -.2px; }
+.volunteer-delivery-icon { background: #e5ecdf; }
+.volunteer-assigned-info { border: 1px solid #e9ecdf; background: linear-gradient(120deg,#f7f8f1,#fbfcf8); }
+.volunteer-progress-btn,.claim-delivery-btn { min-height: 40px; transition: background .18s,transform .18s; }
+.volunteer-progress-btn:hover:not(:disabled),.claim-delivery-btn:hover:not(:disabled) { background: #244b3c; transform: translateY(-1px); }
+.volunteer-location-sharing { border: 1px solid #dce8da; background: #f3f7f0; }
+.volunteer-flow-note { line-height: 1.65; }
+.volunteer-message { border: 1px solid #dce8da; }
+.volunteer-empty-state { box-shadow: 0 6px 20px rgba(24,54,42,.035); }
+.volunteer-empty-state svg { color: #a88943; }
+@media(max-width:550px) {
+ .volunteer-page-heading { align-items: stretch; }
+ .volunteer-refresh-btn { align-self: flex-start; }
+ .volunteer-tabs { overflow-x: auto; }
+ .volunteer-tabs button { flex: 0 0 auto; padding: 11px 12px; font-size: 12px; }
+ .volunteer-delivery-card { padding: 17px; }
+ .volunteer-status-actions { flex-direction: column; }
+ .volunteer-status-actions button { width: 100%; }
+}
