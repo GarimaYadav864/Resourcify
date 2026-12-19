@@ -227,7 +227,7 @@ function RequesterOffersPage() {
           <p>Review the resources your community has offered you.</p>
         </div>
 
-        <button className="offers-refresh" onClick={fetchOffers}>
+        <button className="offers-refresh" onClick={() => fetchOffers()}>
           <RefreshCw size={16} />
           Refresh
         </button>
