@@ -25,6 +25,7 @@ import {
   FileBarChart,
   Scale,
   ChevronDown,
+  UserRound,
 } from "lucide-react";
 
 import { useAuth, type UserRole } from "../context/AuthContext";
@@ -194,6 +195,11 @@ export default function DashboardLayout() {
 
         <div className="sidebar-bottom">
           <div className="sidebar-section-label">ACCOUNT</div>
+
+          <NavLink to={`${roleDashboardPaths[roleKey]}/profile`} className={({ isActive }) => `sidebar-link ${isActive ? "active" : ""}`} onClick={() => setMenuOpen(false)}>
+            <UserRound size={19} />
+            <span>Profile & Settings</span>
+          </NavLink>
 
           <button
             type="button"
