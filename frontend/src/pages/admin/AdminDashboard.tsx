@@ -121,7 +121,14 @@ function AdminDashboard() {
         </button>
       </div>
 
-      {error && <div className="admin-error">{error}</div>}
+      {error && (
+        <div className="admin-error" role="alert">
+          <span>{error}</span>
+          <button onClick={fetchStats} disabled={loading}>
+            {loading ? "Retrying..." : "Try again"}
+          </button>
+        </div>
+      )}
 
       {loading ? (
         <div className="admin-loading">
