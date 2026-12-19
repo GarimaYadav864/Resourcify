@@ -274,3 +274,20 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Resourcify admin reports refinement */
+.admin-reports-page { max-width:1280px; margin:0 auto; }
+.reports-heading h1 { color:#173b32; letter-spacing:-.6px; font-family:"Playfair Display",serif; }
+.reports-primary-button,.reports-secondary-button { min-height:40px; transition:background .18s,transform .18s,border-color .18s; }
+.reports-primary-button:hover:not(:disabled) { background:#24513e; transform:translateY(-1px); }
+.reports-secondary-button:hover:not(:disabled) { background:#f5f8f2; border-color:#bdcdb9; }
+.reports-kpi-card,.reports-performance,.reports-recent-activity,.report-panel { border-radius:13px; box-shadow:0 6px 20px rgba(24,54,42,.035); }
+.reports-kpi-card { transition:transform .18s,box-shadow .18s; }
+.reports-kpi-card:hover { transform:translateY(-2px); box-shadow:0 10px 24px rgba(24,54,42,.06); }
+.reports-kpi-card > strong { color:#173b32; font-family:"Playfair Display",serif; }
+.reports-rate-grid article,.reports-activity-grid article { border:1px solid #edf0e8; background:linear-gradient(145deg,#f8faf6,#f2f6ef); }
+.reports-rate-grid article strong,.reports-activity-grid article strong { color:#173b32; font-family:"Playfair Display",serif; }
+.report-progress-track { background:#e9eee6; }
+.reports-empty { border-radius:13px; }
+@media(max-width:650px) { .reports-actions { flex-wrap:wrap; } .reports-actions button { min-height:42px; } .reports-kpi-card { padding:16px; } }
