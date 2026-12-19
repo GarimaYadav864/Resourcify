@@ -9,7 +9,7 @@ const { getAIMatches } = require("../services/aiMatchingService");
 const { sendNotification } = require("../services/notificationService");
 
 const normalizeUnit = (unit = "") => {
-  const value = String(unit).trim().toLowerCase().replace(/\\s+/g, " ");
+  const value = String(unit).trim().toLowerCase().replace(/\s+/g, " ");
   const aliases = {
     bag: "bag", bags: "bag",
     piece: "piece", pieces: "piece", pc: "piece", pcs: "piece",
