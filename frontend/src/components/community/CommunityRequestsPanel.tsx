@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { MapPin, RefreshCw, Users } from "lucide-react";
 import api from "../../services/api";
+import { useAuth } from "../../context/AuthContext";
 import "./CommunityRequestsPanel.css";
 
 interface CommunityRequest {
@@ -19,6 +20,17 @@ interface CommunityRequest {
 }
 
 export default function CommunityRequestsPanel() {
+  const { user } = useAuth();
+  const activeRole = user?.activeRole || user?.role;
+  const footerAction =
+    activeRole === "requester"
+      ? { to: "/requester/requests/new", label: "Create a request" }
+      : activeRole === "volunteer"
+        ? { to: "/volunteer/deliveries", label: "Explore deliveries" }
+        : activeRole === "admin"
+          ? { to: "/admin/records", label: "View platform records" }
+          : { to: "/provider/resources", label: "Share a resource" };
+
   const [requests, setRequests] = useState<CommunityRequest[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -54,9 +66,9 @@ export default function CommunityRequestsPanel() {
       </div>
 
       {error ? (
-        <p className="community-requests-message">{error}</p>
+        <div className="community-requests-message community-requests-error" role="alert">\n          <span>{error}</span>\n          <button type="button" onClick={fetchRequests} disabled={loading}>\n            {loading ? "Retrying..." : "Try again"}\n          </button>\n        </div>
       ) : loading ? (
-        <p className="community-requests-message">Loading community requests...</p>
+        <div className="community-requests-message" role="status">\n          <span className="community-loading-spinner" aria-hidden="true" />\n          Loading community requests...\n        </div>
       ) : requests.length === 0 ? (
         <div className="community-requests-empty">
           <Users size={25} />
