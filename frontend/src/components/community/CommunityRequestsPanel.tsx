@@ -95,8 +95,8 @@ export default function CommunityRequestsPanel() {
         </div>
       )}
       <div className="community-requests-footer">
-        <span>Showing up to 6 active requests</span>
-        <Link to="/provider/resources">Share a resource</Link>
+        <span>Showing up to 6 community requests</span>
+        <Link to={footerAction.to}>{footerAction.label}</Link>
       </div>
     </section>
   );
