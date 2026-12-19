@@ -180,3 +180,14 @@
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
+
+
+/* Resourcify notification dropdown refinement */
+.notification-trigger { transition:background .18s,border-color .18s,transform .18s; }
+.notification-trigger:hover { background:#f2f6ef; border-color:#cbdac8; transform:translateY(-1px); }
+.notification-trigger:focus-visible,.notification-header button:focus-visible,.notification-actions button:focus-visible { outline:2px solid #23845c; outline-offset:3px; }
+.notification-panel { border-radius:16px; box-shadow:0 20px 55px rgba(7,43,32,.16); }
+.notification-header { background:#fffefa; }
+.notification-item { transition:background .18s; }
+.notification-item:hover { background:#f5f8f2; }
+.notification-actions button { min-height:28px; }
