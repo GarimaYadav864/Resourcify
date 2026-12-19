@@ -35,6 +35,7 @@ interface AuthContextType {
   loading: boolean;
   login: (email: string, password: string) => Promise<AuthUser>;
   register: (data: RegisterData) => Promise<AuthUser>;
+  updateProfile: (data: { name: string; location: string }) => Promise<AuthUser>;
   setActiveRole: (role: UserRole) => void;
   logout: () => void;
 }
@@ -215,6 +216,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return saveSession(response.data.token, response.data.user);
   };
 
+  const updateProfile = async (data: { name: string; location: string }): Promise<AuthUser> => {
+    const response = await api.put("/auth/profile", {
+      name: data.name.trim(),
+      location: data.location.trim(),
+    });
+    const updatedUser = normalizeUser(response.data.user);
+    setUser(updatedUser);
+    localStorage.setItem(USER_KEY, JSON.stringify(updatedUser));
+    return updatedUser;
+  };
+
   const setActiveRole = (role: UserRole) => {
     setUser((currentUser) => {
       if (!currentUser || !currentUser.roles.includes(role)) {
@@ -241,7 +253,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   return (
     <AuthContext.Provider
-      value={{ user, token, loading, login, register, setActiveRole, logout }}
+      value={{ user, token, loading, login, register, updateProfile, setActiveRole, logout }}
     >
       {children}
     </AuthContext.Provider>
