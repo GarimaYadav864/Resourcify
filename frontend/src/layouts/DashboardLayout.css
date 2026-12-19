@@ -415,3 +415,32 @@
 @keyframes profile-menu-in { from { opacity:0; transform:translateY(-5px); } to { opacity:1; transform:translateY(0); } }
 @media(max-width:520px) { .topbar-user { padding:4px; } .profile-chevron { display:none; } }
 @media(prefers-reduced-motion:reduce) { .profile-menu { animation:none; } .profile-chevron { transition:none; } }
+
+
+/* Prevent workspace content from exceeding the viewport */
+.dashboard-shell,
+.dashboard-main,
+.dashboard-content {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.dashboard-main {
+  width: calc(100% - 258px);
+}
+
+.dashboard-content {
+  width: 100%;
+  max-width: 1500px;
+  overflow-x: clip;
+}
+
+@media (max-width: 900px) {
+  .dashboard-main {
+    width: 100%;
+  }
+
+  .dashboard-content {
+    width: 100%;
+  }
+}
