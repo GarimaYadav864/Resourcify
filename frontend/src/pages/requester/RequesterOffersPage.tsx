@@ -65,9 +65,9 @@ function RequesterOffersPage() {
   const [deliveryQuote, setDeliveryQuote] = useState<{ distanceKm: number; quotedCost: number; baseFare: number; ratePerKm: number; distanceCharge: number } | null>(null);
   const [quoteLoading, setQuoteLoading] = useState(false);
 
-  const fetchOffers = useCallback(async () => {
+  const fetchOffers = useCallback(async (silent = false) => {
     try {
-      setLoading(true);
+      if (!silent) setLoading(true);
       setError("");
 
       const [offersResponse, deliveriesResponse] = await Promise.all([
@@ -89,7 +89,7 @@ function RequesterOffersPage() {
         err instanceof Error ? err.message : "Unable to load your offers."
       );
     } finally {
-      setLoading(false);
+      if (!silent) setLoading(false);
     }
   }, []);
 
@@ -102,15 +102,36 @@ function RequesterOffersPage() {
 
     try {
       setProcessingId(offerId);
-      await api.patch(`/offers/${offerId}/confirm`);
-      await fetchOffers();
+      setError("");
 
-      // Open delivery setup immediately after requester verification.
+      const response = await api.patch(`/offers/${offerId}/confirm`);
+
+      // Update the confirmed offer locally so the delivery form is not
+      // dependent on a second, combined offers-and-deliveries request.
+      setOffers((current) =>
+        current.map((offer) =>
+          offer._id === offerId
+            ? {
+                ...offer,
+                status: response.data.offer?.status || "accepted",
+                requesterConfirmed:
+                  response.data.offer?.requesterConfirmed ?? true,
+              }
+            : offer
+        )
+      );
+
       setDeliveryMethod("self_pickup");
       setDeliveryQuote(null);
       setArrangingOfferId(offerId);
-    } catch {
-      setError("Unable to confirm this offer. Please try again.");
+
+      // Refresh in the background without replacing the page with a loader.
+      await fetchOffers(true);
+    } catch (err: any) {
+      setError(
+        err?.response?.data?.message ||
+          "Unable to confirm this offer. Please try again."
+      );
     } finally {
       setProcessingId(null);
     }
