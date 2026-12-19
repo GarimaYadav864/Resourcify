@@ -121,9 +121,11 @@ function ProviderDashboard() {
       </div>
 
       {error && (
-        <div className="provider-error">
-          {error}
-          <button onClick={fetchDashboard}>Try again</button>
+        <div className="provider-error" role="alert">
+          <span>{error}</span>
+          <button onClick={fetchDashboard} disabled={loading}>
+            {loading ? "Retrying..." : "Try again"}
+          </button>
         </div>
       )}
 
