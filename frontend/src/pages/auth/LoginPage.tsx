@@ -150,7 +150,7 @@ export default function LoginPage() {
           </form>
 
           <div className="auth-divider">
-            <span>NEW TO COMMONSENSE?</span>
+            <span>NEW TO RESOURCIFY?</span>
           </div>
 
           <p className="auth-switch">

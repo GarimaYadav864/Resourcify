@@ -394,3 +394,91 @@
 .user-avatar { border: 2px solid #fff; box-shadow: 0 0 0 1px #dce7da; }
 .sidebar-community-card { border-radius: 14px; background: rgba(255,255,255,.035); }
 @media (max-width: 520px) { .dashboard-content { padding-top: 25px; } }
+
+
+/* Account menu and shared workspace finish */
+.topbar-profile { position:relative; }
+.topbar-user { padding:5px 8px; border:1px solid transparent; border-radius:12px; background:transparent; text-align:left; cursor:pointer; transition:background .18s,border-color .18s; }
+.topbar-user:hover,.topbar-user[aria-expanded="true"] { background:#f4f7f1; border-color:#e2eadf; }
+.profile-chevron { color:#829187; transition:transform .18s ease; }
+.profile-chevron.open { transform:rotate(180deg); }
+.profile-menu { position:absolute; top:calc(100% + 12px); right:0; z-index:120; width:min(290px,calc(100vw - 32px)); padding:8px; border:1px solid #e5eadf; border-radius:15px; background:#fffefa; box-shadow:0 18px 48px rgba(7,43,32,.16); animation:profile-menu-in .16s ease-out; }
+.profile-menu-heading { display:grid; gap:5px; padding:13px 12px 14px; }
+.profile-menu-heading strong { color:var(--forest); font-size:14px; }
+.profile-menu-heading span,.profile-menu-heading small { color:var(--muted); font-size:11px; overflow-wrap:anywhere; }
+.profile-menu-role { display:flex; align-items:center; justify-content:space-between; gap:10px; margin:0 4px; padding:12px 9px; border-top:1px solid #edf0e8; border-bottom:1px solid #edf0e8; }
+.profile-menu-role span { color:#829187; font-size:9px; font-weight:800; letter-spacing:1px; }
+.profile-menu-role strong { color:var(--forest); font-size:11px; }
+.profile-logout { width:100%; min-height:42px; display:flex; align-items:center; gap:10px; margin-top:5px; padding:0 11px; border:0; border-radius:9px; background:transparent; color:#a64b40; text-align:left; font:inherit; font-size:12px; font-weight:700; cursor:pointer; }
+.profile-logout:hover { background:#fff1ee; }
+.profile-logout:focus-visible,.topbar-user:focus-visible { outline:2px solid var(--forest-light); outline-offset:3px; }
+@keyframes profile-menu-in { from { opacity:0; transform:translateY(-5px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:520px) { .topbar-user { padding:4px; } .profile-chevron { display:none; } }
+@media(prefers-reduced-motion:reduce) { .profile-menu { animation:none; } .profile-chevron { transition:none; } }
+
+
+/* Prevent workspace content from exceeding the viewport */
+.dashboard-shell,
+.dashboard-main,
+.dashboard-content {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.dashboard-main {
+  width: calc(100% - 258px);
+}
+
+.dashboard-content {
+  width: 100%;
+  max-width: 1500px;
+  overflow-x: clip;
+}
+
+@media (max-width: 900px) {
+  .dashboard-main {
+    width: 100%;
+  }
+
+  .dashboard-content {
+    width: 100%;
+  }
+}
+
+
+/* Final workspace sizing correction: sidebar occupies its own 258px gutter */
+.dashboard-main {
+  width: auto;
+  min-width: 0;
+  margin-left: 258px;
+  box-sizing: border-box;
+}
+
+.dashboard-content {
+  display: block;
+  width: 100%;
+  max-width: 1500px;
+  min-width: 0;
+  margin-inline: auto;
+  padding: clamp(22px, 2.6vw, 42px) clamp(16px, 2.6vw, 42px) 55px;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+@media (max-width: 900px) {
+  .dashboard-main {
+    width: auto;
+    margin-left: 0;
+  }
+
+  .dashboard-content {
+    width: 100%;
+    padding: 28px clamp(16px, 3vw, 24px) 42px;
+  }
+}
+
+@media (max-width: 520px) {
+  .dashboard-content {
+    padding: 22px 14px 32px;
+  }
+}

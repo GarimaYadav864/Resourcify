@@ -1,6 +1,6 @@
 
 import { useState, type FormEvent } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import {
   ArrowRight,
   Eye,
@@ -39,9 +39,15 @@ const roles = [
 
 export default function RegisterPage() {
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
   const { register } = useAuth();
 
-  const [role, setRole] = useState<PublicUserRole>("requester");
+  const [role, setRole] = useState<PublicUserRole>(() => {
+    const requestedRole = searchParams.get("role");
+    return requestedRole === "provider" || requestedRole === "volunteer"
+      ? requestedRole
+      : "requester";
+  });
   const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");

@@ -73,3 +73,69 @@
   }
 }
 
+
+
+/* Consistent dashboard-card polish */
+.stat-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: transparent;
+  transition: background-color 0.2s ease;
+}
+
+.stat-card-green::before {
+  background: #286b50;
+}
+
+.stat-card-gold::before {
+  background: #b18b3e;
+}
+
+.stat-card:focus-within {
+  outline: 3px solid rgba(40, 107, 80, 0.18);
+  outline-offset: 2px;
+}
+
+.stat-card-value {
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-card-detail {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 420px) {
+  .stat-card {
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  .stat-card-icon {
+    width: 37px;
+    height: 37px;
+  }
+
+  .stat-card-value {
+    margin-top: 13px;
+    font-size: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stat-card,
+  .stat-card::before {
+    transition: none;
+  }
+
+  .stat-card:hover {
+    transform: none;
+  }
+}

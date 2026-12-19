@@ -69,3 +69,103 @@ img {
   font-size: 16px;
   font-weight: 600;
 }
+
+/* Shared session-loading state */
+.route-loading {
+  position: relative;
+  flex-direction: column;
+  gap: 18px;
+  padding: 32px 20px;
+  color: var(--forest);
+  text-align: center;
+  letter-spacing: 0.1px;
+}
+
+.route-loading::before {
+  content: "";
+  width: 38px;
+  height: 38px;
+  border: 3px solid #dce8dc;
+  border-top-color: var(--gold);
+  border-right-color: var(--forest-light);
+  border-radius: 50%;
+  animation: resourcify-route-spin 0.85s linear infinite;
+}
+
+.route-loading::after {
+  content: "RESOURCIFY";
+  color: #819087;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.4px;
+}
+
+@keyframes resourcify-route-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-loading::before {
+    animation-duration: 2.5s;
+  }
+}
+
+
+/* Site-wide responsive safeguards */
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+}
+
+body {
+  overflow-x: clip;
+}
+
+#root {
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+img,
+video,
+canvas,
+svg {
+  max-width: 100%;
+}
+
+input,
+select,
+textarea,
+button {
+  max-width: 100%;
+}
+
+input,
+select,
+textarea {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .dashboard-content {
+    padding-inline: clamp(16px, 3vw, 24px);
+  }
+}
+
+@media (max-width: 520px) {
+  .dashboard-content {
+    padding-inline: 16px;
+  }
+
+  h1 {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

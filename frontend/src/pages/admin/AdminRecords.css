@@ -327,3 +327,20 @@
     gap: 10px;
   }
 }
+
+
+/* Resourcify admin records refinement */
+.admin-records-page { max-width: 1280px; margin: 0 auto; }
+.records-heading h1 { color: #173b32; letter-spacing: -.6px; font-family: "Playfair Display",serif; }
+.records-refresh,.records-reset,.records-pagination button { min-height: 40px; transition: background .18s,border-color .18s,transform .18s; }
+.records-refresh:hover,.records-reset:hover,.records-pagination button:hover:not(:disabled) { background: #f4f8f1; border-color: #bdcdb9; }
+.records-tabs button { transition: color .18s,background .18s; border-radius: 8px 8px 0 0; }
+.records-tabs button:hover:not(.active) { color: #174138; background: #f7faf5; }
+.records-search:focus-within,.records-filter-input:focus,.records-toolbar select:focus { border-color: #78977f; box-shadow: 0 0 0 3px rgba(49,91,68,.1); }
+.record-card { box-shadow: 0 4px 15px rgba(24,54,42,.025); transition: border-color .18s,box-shadow .18s; }
+.record-card:hover { border-color: #cbd9c9; box-shadow: 0 8px 20px rgba(24,54,42,.055); }
+.record-icon { background: #e5ecdf; }
+.record-primary h3 { color: #173b32; }
+.record-details { background: #f8faf6; }
+.records-empty { background: #fff; }
+@media(max-width:700px) { .records-tabs { overflow-x:auto; } .records-tabs button { flex:0 0 auto; padding:11px 13px; } .record-card:hover { box-shadow:none; } }

@@ -131,9 +131,11 @@ function RequesterDashboard() {
       </section>
 
       {error && (
-        <div className="dashboard-error">
-          {error}
-          <button onClick={fetchDashboard}>Try again</button>
+        <div className="dashboard-error" role="alert">
+          <span>{error}</span>
+          <button onClick={fetchDashboard} disabled={loading}>
+            {loading ? "Retrying..." : "Try again"}
+          </button>
         </div>
       )}
 

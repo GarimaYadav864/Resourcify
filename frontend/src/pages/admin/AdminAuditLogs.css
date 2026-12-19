@@ -192,3 +192,19 @@
     text-align: left;
   }
 }
+
+
+/* Resourcify admin audit log refinement */
+.admin-audit-page { max-width:1280px; margin:0 auto; }
+.audit-heading h1 { color:#173b32; letter-spacing:-.6px; font-family:"Playfair Display",serif; }
+.audit-refresh { min-height:40px; transition:background .18s,border-color .18s; }
+.audit-refresh:hover:not(:disabled),.audit-pagination button:hover:not(:disabled) { background:#f5f8f2; border-color:#bdcdb9; }
+.audit-summary,.audit-card { border-radius:13px; box-shadow:0 6px 20px rgba(24,54,42,.035); }
+.audit-summary { border-left:3px solid #c8a85b; }
+.audit-card { transition:border-color .18s,box-shadow .18s; }
+.audit-card:hover { border-color:#cbd9c9; box-shadow:0 9px 22px rgba(24,54,42,.055); }
+.audit-card h3 { color:#173b32; }
+.audit-status-change span:not(.audit-arrow) { border:1px solid #e5ebe2; }
+.audit-reason { line-height:1.65; }
+.audit-empty { background:#fff; }
+@media(max-width:600px) { .audit-heading { align-items:stretch; } .audit-refresh { align-self:flex-start; } .audit-pagination { flex-wrap:wrap; } }

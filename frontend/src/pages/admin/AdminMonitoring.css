@@ -212,3 +212,21 @@
     padding: 16px;
   }
 }
+
+
+/* Resourcify admin monitoring refinement */
+.admin-monitor-page { max-width: 1280px; margin: 0 auto; }
+.monitor-heading h1 { letter-spacing: -.7px; }
+.monitor-refresh { min-height: 42px; border-radius: 9px; cursor: pointer; transition: background .18s,transform .18s; }
+.monitor-refresh:hover:not(:disabled) { background: #174b3b; transform: translateY(-1px); }
+.monitor-stat-card,.monitor-panel { border-radius: 13px; box-shadow: 0 6px 20px rgba(24,54,42,.035); transition: border-color .18s,box-shadow .18s,transform .18s; }
+.monitor-stat-card { position: relative; overflow: hidden; }
+.monitor-stat-card::after { content:""; position:absolute; inset:0 auto 0 0; width:3px; background:#c8a85b; }
+.monitor-stat-card > strong { font-family:"Playfair Display",serif; }
+.monitor-panel h3 { color: #173b32; }
+.monitor-status-row { line-height: 1.5; }
+.monitor-table-panel { overflow: hidden; }
+.monitor-table-wrap th { background: #f4f6f0; }
+.monitor-table-wrap tbody tr:hover { background: #f8faf6; }
+.monitor-status-badge { text-transform: capitalize; }
+@media(max-width:650px) { .admin-monitor-page { padding:20px 14px; } .monitor-stat-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .monitor-stat-card { padding:15px; } }

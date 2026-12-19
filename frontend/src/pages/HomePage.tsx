@@ -256,11 +256,11 @@ function App() {
           </p>
 
           <div className="join-actions">
-            <Link to="/register" className="button button-light">
+            <Link to="/register?role=requester" className="button button-light">
               I Need Resources <ArrowRight size={17} />
             </Link>
 
-            <Link to="/register" className="button button-outline">
+            <Link to="/register?role=provider" className="button button-outline">
               I Have Resources <ArrowRight size={17} />
             </Link>
           </div>

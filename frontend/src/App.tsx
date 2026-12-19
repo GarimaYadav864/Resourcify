@@ -7,6 +7,7 @@ import {
 } from "react-router-dom";
 
 import HomePage from "./pages/HomePage";
+import ProfilePage from "./pages/profile/ProfilePage";
 import LoginPage from "./pages/auth/LoginPage";
 import RegisterPage from "./pages/auth/RegisterPage";
 import ForgotPasswordPage from "./pages/auth/ForgotPasswordPage";
@@ -56,6 +57,7 @@ function AppRoutes() {
         <Route path="/requester" element={<DashboardLayout />}>
           <Route index element={<RequesterDashboard />} />
           <Route path="dashboard" element={<RequesterDashboard />} />
+          <Route path="profile" element={<ProfilePage />} />
           <Route path="requests" element={<MyRequestsPage />} />
           <Route path="requests/new" element={<CreateRequestPage />} />
           <Route path="offers" element={<RequesterOffersPage />} />
@@ -68,6 +70,7 @@ function AppRoutes() {
         <Route path="/provider" element={<DashboardLayout />}>
           <Route index element={<ProviderDashboard />} />
           <Route path="dashboard" element={<ProviderDashboard />} />
+          <Route path="profile" element={<ProfilePage />} />
           <Route path="resources" element={<ProviderResourcesPage />} />
           <Route path="offers" element={<ProviderOffersPage />} />
           <Route path="deliveries" element={<ProviderDeliveriesPage />} />
@@ -79,6 +82,7 @@ function AppRoutes() {
         <Route path="/volunteer" element={<DashboardLayout />}>
           <Route index element={<VolunteerDashboard />} />
           <Route path="dashboard" element={<VolunteerDashboard />} />
+          <Route path="profile" element={<ProfilePage />} />
           <Route path="deliveries" element={<VolunteerDeliveriesPage />} />
         </Route>
       </Route>
@@ -101,6 +105,7 @@ function AppRoutes() {
         <Route path="/admin" element={<DashboardLayout />}>
           <Route index element={<AdminDashboard />} />
           <Route path="dashboard" element={<AdminDashboard />} />
+          <Route path="profile" element={<ProfilePage />} />
           <Route path="users" element={<AdminUsers />} />
           <Route path="monitoring" element={<AdminMonitoring />} />
           <Route path="records" element={<AdminRecords />} />

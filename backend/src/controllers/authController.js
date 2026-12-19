@@ -244,6 +244,42 @@ const loginUser = async (req, res) => {
 };
 
 
+const updateMe = async (req, res) => {
+  try {
+    const { name, location } = req.body || {};
+    if (typeof name !== "string" || typeof location !== "string") {
+      return res.status(400).json({ success: false, message: "Name and location are required" });
+    }
+    const cleanName = name.trim();
+    const cleanLocation = location.trim();
+    if (cleanName.length < 2 || cleanName.length > 50) {
+      return res.status(400).json({ success: false, message: "Name must be between 2 and 50 characters" });
+    }
+    if (!cleanLocation || cleanLocation.length > 120) {
+      return res.status(400).json({ success: false, message: "Please enter a valid location (up to 120 characters)" });
+    }
+    req.user.name = cleanName;
+    req.user.location = cleanLocation;
+    await req.user.save();
+    return res.status(200).json({
+      success: true,
+      message: "Profile updated successfully",
+      user: {
+        id: req.user._id,
+        name: req.user.name,
+        email: req.user.email,
+        location: req.user.location,
+        role: req.user.activeRole || req.user.role,
+        roles: req.user.roles || [req.user.role],
+        activeRole: req.user.activeRole || req.user.role,
+      },
+    });
+  } catch (error) {
+    console.error("Profile update error:", error);
+    return res.status(500).json({ success: false, message: "Unable to update profile right now" });
+  }
+};
+
 const forgotPassword = async (req, res) => {
   try {
     const { email } = req.body;
@@ -344,5 +380,5 @@ const getMe = async (req, res) => {
 
 
 
-module.exports = { registerUser, loginUser, getMe, forgotPassword, resetPassword };
+module.exports = { registerUser, loginUser, getMe, updateMe, forgotPassword, resetPassword };
 

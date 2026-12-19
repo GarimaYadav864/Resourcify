@@ -582,3 +582,44 @@
 .condition-report-comparison { display: grid; gap: 10px; margin: 16px 0; }
 .condition-report-comparison h4 { margin: 0; color: var(--forest); }
 .condition-report-comparison > p { margin: 0; color: var(--muted); font-size: 12px; }
+
+
+/* Resourcify delivery tracking refinement */
+.delivery-page { max-width: 1180px; }
+.delivery-heading { align-items: flex-end; }
+.delivery-heading h1 { color: var(--forest); letter-spacing: -.7px; }
+.delivery-refresh { min-height: 42px; transition: all .18s ease; }
+.delivery-refresh:hover { border-color: var(--forest); background: #f7faf5; transform: translateY(-1px); }
+.delivery-summary > div { position: relative; overflow: hidden; box-shadow: 0 5px 18px rgba(24,54,42,.035); }
+.delivery-summary > div::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 3px; background: #c8a85b; }
+.delivery-summary strong { font-family: "Playfair Display",serif; font-size: 29px; }
+.delivery-card { box-shadow: 0 7px 22px rgba(24,54,42,.045); transition: border-color .2s,box-shadow .2s,transform .2s; }
+.delivery-card:hover { border-color: #cbd9c9; box-shadow: 0 12px 28px rgba(24,54,42,.07); transform: translateY(-2px); }
+.delivery-card-heading h3 { color: var(--forest); font-size: 20px; }
+.delivery-status { white-space: nowrap; }
+.delivery-provider { padding: 12px; border-radius: 10px; background: #f8faf6; }
+.provider-avatar { flex: 0 0 auto; background: #e5ecdf; }
+.delivery-meta strong { color: #263b31; }
+.delivery-timeline { border: 1px solid #edf0e8; background: linear-gradient(120deg,#f8faf5,#fcfcf9); }
+.timeline-step { line-height: 1.4; }
+.delivery-live-location { box-shadow: 0 4px 14px rgba(24,54,42,.035); }
+.delivery-live-location a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.delivery-payment-panel { box-shadow: 0 5px 18px rgba(24,54,42,.035); }
+.delivery-pay-btn,.receipt-btn,.condition-report-submit { min-height: 39px; transition: filter .18s,transform .18s; }
+.delivery-pay-btn:hover:not(:disabled),.receipt-btn:hover:not(:disabled),.condition-report-submit:hover:not(:disabled) { filter: brightness(.96); transform: translateY(-1px); }
+.condition-report-panel,.condition-report-saved { box-shadow: 0 4px 14px rgba(24,54,42,.025); }
+.condition-report-panel select:focus,.condition-report-panel textarea:focus,.condition-report-panel input:focus { outline: 3px solid rgba(49,91,68,.12); border-color: var(--forest); }
+.delivery-empty,.delivery-loading { box-shadow: 0 7px 22px rgba(24,54,42,.035); }
+.delivery-empty > svg,.delivery-loading > svg { color: #a88943; }
+@media(max-width:700px) {
+ .delivery-heading { align-items: stretch; }
+ .delivery-refresh { align-self: flex-start; }
+ .delivery-summary { grid-template-columns: repeat(3,minmax(0,1fr)); }
+ .delivery-summary > div { min-width: 0; gap: 7px; padding: 12px 10px; }
+ .delivery-summary span { font-size: 10px; line-height: 1.35; }
+ .delivery-summary strong { font-size: 23px; }
+ .delivery-card { padding: 17px; }
+ .delivery-card-heading { flex-direction: column; }
+ .delivery-payment-panel { padding: 14px; }
+ .delivery-contribution-actions { flex-wrap: wrap; }
+}

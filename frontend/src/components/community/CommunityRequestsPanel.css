@@ -29,3 +29,114 @@
 .community-requests-footer { display:flex; justify-content:space-between; align-items:center; gap:10px; color:#8b9188; font-size:10px; }
 .community-requests-footer a { color:#286b50; font-weight:700; text-decoration:none; }
 @media(max-width:650px) { .community-requests-list { grid-template-columns:1fr; } }
+
+
+.community-requests-panel {
+  box-shadow: 0 8px 24px rgba(7, 63, 45, 0.035);
+}
+
+.community-requests-heading button,
+.community-requests-footer a,
+.community-requests-error button {
+  transition: background-color 0.18s ease, color 0.18s ease,
+    border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.community-requests-heading button:hover:not(:disabled) {
+  border-color: #c5d6c4;
+  background: #f2f7f0;
+}
+
+.community-requests-heading button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.community-requests-heading button:focus-visible,
+.community-requests-footer a:focus-visible,
+.community-requests-error button:focus-visible {
+  outline: 3px solid rgba(40, 107, 80, 0.24);
+  outline-offset: 3px;
+}
+
+.community-request-card {
+  background: #fffefa;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease,
+    transform 0.18s ease;
+}
+
+.community-request-card:hover {
+  border-color: #cbd9c9;
+  box-shadow: 0 8px 20px rgba(7, 63, 45, 0.06);
+  transform: translateY(-2px);
+}
+
+.community-requests-message {
+  min-height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  line-height: 1.6;
+}
+
+.community-loading-spinner {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  border: 2px solid #dce8dc;
+  border-top-color: #b18b3e;
+  border-radius: 50%;
+  animation: community-panel-spin 0.8s linear infinite;
+}
+
+@keyframes community-panel-spin {
+  to { transform: rotate(360deg); }
+}
+
+.community-requests-error {
+  flex-wrap: wrap;
+  color: #a33f34;
+}
+
+.community-requests-error button {
+  padding: 7px 11px;
+  border: 1px solid #efd8d2;
+  border-radius: 8px;
+  background: #fffaf9;
+  color: #963b34;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.community-requests-error button:hover:not(:disabled) {
+  background: #f9eeeb;
+}
+
+.community-requests-footer {
+  flex-wrap: wrap;
+}
+
+.community-requests-footer a:hover {
+  color: #174f39;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .community-loading-spinner {
+    animation-duration: 2.5s;
+  }
+
+  .community-request-card,
+  .community-requests-heading button,
+  .community-requests-footer a,
+  .community-requests-error button {
+    transition: none;
+  }
+
+  .community-request-card:hover {
+    transform: none;
+  }
+}

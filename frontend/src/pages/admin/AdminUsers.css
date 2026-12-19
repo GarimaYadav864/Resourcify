@@ -297,3 +297,21 @@
     flex-direction: column;
   }
 }
+
+
+/* Resourcify admin user management refinement */
+.admin-users-page { max-width: 1280px; margin: 0 auto; }
+.admin-users-heading h1 { letter-spacing: -.7px; }
+.admin-users-total,.admin-users-table-card { box-shadow: 0 7px 22px rgba(24,54,42,.04); }
+.admin-users-total { border-radius: 12px; }
+.admin-users-search,.admin-users-toolbar select { min-height: 46px; border-radius: 9px; transition: border-color .18s,box-shadow .18s; }
+.admin-users-search:focus-within,.admin-users-toolbar select:focus { border-color: #78977f; box-shadow: 0 0 0 3px rgba(49,91,68,.1); }
+.admin-refresh-button { min-height: 46px; cursor: pointer; transition: background .18s,border-color .18s; }
+.admin-users-table-card { border-radius: 13px; }
+.admin-users-table th { background: #f4f6f0; }
+.admin-users-table tbody tr { transition: background .16s; }
+.admin-users-table tbody tr:hover { background: #f7faf5; }
+.admin-member-avatar { border: 1px solid #dce8d9; }
+.admin-users-pagination button { transition: background .18s,border-color .18s; }
+.admin-users-pagination button:hover:not(:disabled) { background: #edf3e9; border-color: #b9cbb7; }
+@media(max-width:700px) { .admin-users-page { padding: 20px 14px; } .admin-users-total { width: 100%; box-sizing: border-box; } }
