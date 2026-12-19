@@ -24,6 +24,7 @@ import {
   History,
   FileBarChart,
   Scale,
+  ChevronDown,
 } from "lucide-react";
 
 import { useAuth, type UserRole } from "../context/AuthContext";
@@ -87,6 +88,7 @@ const roleNames: Record<UserRole, string> = {
 
 export default function DashboardLayout() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [profileOpen, setProfileOpen] = useState(false);
 
   const navigate = useNavigate();
   const location = useLocation();
@@ -97,6 +99,7 @@ export default function DashboardLayout() {
 
   useEffect(() => {
     setMenuOpen(false);
+    setProfileOpen(false);
   }, [location.pathname]);
 
   const navigationLinks =
@@ -122,6 +125,7 @@ export default function DashboardLayout() {
   };
 
   const handleLogout = () => {
+    setProfileOpen(false);
     logout();
     navigate("/login", { replace: true });
   };
@@ -252,15 +256,43 @@ export default function DashboardLayout() {
           <div className="topbar-actions">
             <NotificationCenter />
 
-            <div className="topbar-user">
-              <div className="user-avatar">
-                {user?.name?.charAt(0).toUpperCase() || "U"}
-              </div>
+            <div className="topbar-profile">
+              <button
+                type="button"
+                className="topbar-user"
+                onClick={() => setProfileOpen((open) => !open)}
+                aria-expanded={profileOpen}
+                aria-haspopup="menu"
+                aria-label="Open account menu"
+              >
+                <div className="user-avatar">
+                  {user?.name?.charAt(0).toUpperCase() || "U"}
+                </div>
 
-              <div className="user-details">
-                <strong>{user?.name || "Community Member"}</strong>
-                <span>{roleLabel}</span>
-              </div>
+                <div className="user-details">
+                  <strong>{user?.name || "Community Member"}</strong>
+                  <span>{roleLabel}</span>
+                </div>
+                <ChevronDown size={16} className={profileOpen ? "profile-chevron open" : "profile-chevron"} />
+              </button>
+
+              {profileOpen && (
+                <div className="profile-menu" role="menu" aria-label="Account menu">
+                  <div className="profile-menu-heading">
+                    <strong>{user?.name || "Community Member"}</strong>
+                    <span>{user?.email}</span>
+                    {user?.location && <small>{user.location}</small>}
+                  </div>
+                  <div className="profile-menu-role">
+                    <span>ACTIVE WORKSPACE</span>
+                    <strong>{roleLabel}</strong>
+                  </div>
+                  <button type="button" className="profile-logout" role="menuitem" onClick={handleLogout}>
+                    <LogOut size={17} />
+                    Sign out
+                  </button>
+                </div>
+              )}
             </div>
           </div>
         </header>
