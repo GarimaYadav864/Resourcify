@@ -506,3 +506,37 @@
 .condition-report-comparison { display: grid; gap: 10px; margin: 16px 0; }
 .condition-report-comparison h4 { margin: 0; color: var(--forest); }
 .condition-report-comparison > p { margin: 0; color: var(--muted); font-size: 12px; }
+
+
+/* Resourcify provider delivery refinement */
+.provider-deliveries-header h1 { letter-spacing: -.7px; }
+.provider-deliveries-header { align-items: flex-end; }
+.delivery-refresh-btn { min-height: 42px; transition: all .18s ease; }
+.delivery-refresh-btn:hover:not(:disabled) { border-color: #9caf9b; background: #f7faf5; transform: translateY(-1px); }
+.delivery-stat-card { position: relative; overflow: hidden; box-shadow: 0 5px 18px rgba(24,54,42,.035); }
+.delivery-stat-card::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 3px; background: #c8a85b; }
+.delivery-stat-card strong { font-family: "Playfair Display",serif; }
+.provider-delivery-card { transition: border-color .2s,box-shadow .2s,transform .2s; }
+.provider-delivery-card:hover { border-color: #cbd9c9; box-shadow: 0 12px 28px rgba(24,54,42,.075); transform: translateY(-2px); }
+.provider-delivery-title h3 { letter-spacing: -.2px; }
+.provider-delivery-package-icon { flex: 0 0 auto; background: #e5ecdf; }
+.provider-delivery-detail strong,.provider-delivery-info strong { overflow-wrap: anywhere; }
+.delivery-dispatch-btn { min-height: 40px; transition: background .18s,transform .18s; }
+.delivery-dispatch-btn:hover:not(:disabled) { background: #244b3c; transform: translateY(-1px); }
+.provider-contribution-summary { box-shadow: 0 4px 14px rgba(24,54,42,.025); }
+.condition-report-panel,.condition-report-saved { box-shadow: 0 4px 14px rgba(24,54,42,.025); }
+.condition-report-panel select:focus,.condition-report-panel textarea:focus,.condition-report-panel input:focus { outline: 3px solid rgba(49,91,68,.12); border-color: var(--forest); }
+@media(max-width:760px) {
+ .provider-deliveries-header { align-items: stretch; }
+ .delivery-refresh-btn { align-self: flex-start; }
+ .delivery-stats { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+ .delivery-stat-card { min-width: 0; gap: 8px; padding: 12px 9px; }
+ .delivery-stat-icon { width: 34px; height: 34px; }
+ .delivery-stat-card strong { font-size: 21px; }
+ .delivery-stat-card span:last-child { font-size: 10px; line-height: 1.3; }
+}
+@media(max-width:480px) {
+ .delivery-stats { grid-template-columns: 1fr; }
+ .delivery-stat-card { padding: 14px; }
+ .provider-delivery-card-top { gap: 10px; }
+}
