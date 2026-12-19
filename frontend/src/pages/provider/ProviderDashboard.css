@@ -506,3 +506,34 @@
     flex-direction: column;
   }
 }
+
+
+/* Use the actual content width rather than the browser viewport */
+.provider-dashboard {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  box-sizing: border-box;
+}
+
+.provider-stats {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+}
+
+.provider-content-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+}
+
+.provider-welcome,
+.provider-stat-card,
+.provider-panel,
+.provider-community-banner {
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .provider-stats,
+  .provider-content-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
