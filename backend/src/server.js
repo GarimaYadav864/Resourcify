@@ -33,10 +33,22 @@ const allowedOrigins = [
   "http://localhost:5173",
 ];
 
+// Allow the production site, local development, and only this
+// Resourcify Vercel project's preview deployments.
+const isResourcifyPreview = (origin) =>
+  /^https:\/\/common-sense(?:-[a-z0-9-]+)?-pikachu-8cd0\.vercel\.app$/i.test(origin);
+
 app.use(
   cors({
-    origin: allowedOrigins,
-    methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
+    origin: (origin, callback) => {
+      // Requests without an Origin header (health checks/server clients) are allowed.
+      if (!origin || allowedOrigins.includes(origin) || isResourcifyPreview(origin)) {
+        return callback(null, true);
+      }
+
+      return callback(new Error("Origin is not allowed by CORS"));
+    },
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
   })
 );
