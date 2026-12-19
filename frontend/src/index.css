@@ -109,3 +109,63 @@ img {
     animation-duration: 2.5s;
   }
 }
+
+
+/* Site-wide responsive safeguards */
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+}
+
+body {
+  overflow-x: clip;
+}
+
+#root {
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+img,
+video,
+canvas,
+svg {
+  max-width: 100%;
+}
+
+input,
+select,
+textarea,
+button {
+  max-width: 100%;
+}
+
+input,
+select,
+textarea {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .dashboard-content {
+    padding-inline: clamp(16px, 3vw, 24px);
+  }
+}
+
+@media (max-width: 520px) {
+  .dashboard-content {
+    padding-inline: 16px;
+  }
+
+  h1 {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
