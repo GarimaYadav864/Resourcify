@@ -26,10 +26,10 @@ UNIT_ALIASES = {
 TOKEN_GROUPS = {
     "water": {"water", "drinking", "bottled", "beverage", "beverages"},
     "rice": {"rice"},
-    "food": {"food", "foods", "grocery", "groceries", "meal", "meals"},
-    "clothing": {"clothing", "clothes", "apparel", "garment", "garments"},
-    "blanket": {"blanket", "blankets", "bedding"},
-    "medicine": {"medicine", "medicines", "medication", "medications", "drug", "drugs"},
+    "food": {"food", "foods", "grocery", "groceries", "meal", "meals", "nutrition"},
+    "clothing": {"clothing", "clothes", "apparel", "garment", "garments", "wear", "wearables"},
+    "blanket": {"blanket", "blankets", "bedding", "bedsheet", "bedsheets"},
+    "medicine": {"medicine", "medicines", "medication", "medications", "drug", "drugs", "medical", "health", "healthcare"},
     "book": {"book", "books", "textbook", "textbooks"},
 }
 
@@ -47,7 +47,7 @@ GENERIC_WORDS = {
 
 
 def normalize_unit(unit: str) -> str:
-    value = re.sub(r"\\s+", " ", unit.strip().lower())
+    value = re.sub(r"\s+", " ", unit.strip().lower())
     return UNIT_ALIASES.get(value, value)
 
 
