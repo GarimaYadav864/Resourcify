@@ -196,7 +196,7 @@ export default function DashboardLayout() {
         <div className="sidebar-bottom">
           <div className="sidebar-section-label">ACCOUNT</div>
 
-          <NavLink to={`${roleDashboardPaths[roleKey]}/profile`} className={({ isActive }) => `sidebar-link ${isActive ? "active" : ""}`} onClick={() => setMenuOpen(false)}>
+          <NavLink to={`${roleKey === "admin" ? "/admin" : `/${roleKey}`}/profile`} className={({ isActive }) => `sidebar-link ${isActive ? "active" : ""}`} onClick={() => setMenuOpen(false)}>
             <UserRound size={19} />
             <span>Profile & Settings</span>
           </NavLink>
