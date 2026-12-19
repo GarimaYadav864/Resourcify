@@ -114,7 +114,7 @@ function ProviderDashboard() {
           </p>
         </div>
 
-        <Link to="/provider/resources/new" className="provider-primary-btn">
+        <Link to="/provider/resources" className="provider-primary-btn">
           <Plus size={18} />
           Add Resource
         </Link>
@@ -187,7 +187,7 @@ function ProviderDashboard() {
               <Package size={30} />
               <h3>No resources listed yet</h3>
               <p>Add your first resource to start helping your community.</p>
-              <Link to="/provider/resources/new">
+              <Link to="/provider/resources">
                 Add a Resource
               </Link>
             </div>
@@ -263,7 +263,7 @@ function ProviderDashboard() {
           </p>
         </div>
 
-        <Link to="/provider/resources/new">
+        <Link to="/provider/resources">
           Share a Resource <ArrowRight size={17} />
         </Link>
       </section>
